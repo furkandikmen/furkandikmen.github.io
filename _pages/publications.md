@@ -190,6 +190,30 @@ permalink: /publications/
 
     <div class="year">2026</div>
 
+   <article class="pub">
+  <div class="dot" aria-hidden="true"></div>
+
+  <h3>
+    What you see is not what you hear.
+    <span class="badge">Squib</span>
+  </h3>
+
+  <p class="meta">
+    <strong>Furkan Dikmen</strong> and Lena Baunaz
+    <em>Glossa (2026)</em>.
+  </p>
+
+  <p class="links">
+    <a
+      href="https://furkandikmen.com/assets/publications/main text.pdf"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      DOI
+    </a>
+  </p>
+</article> 
+
 <article class="pub">
   <div class="dot" aria-hidden="true"></div>
 
