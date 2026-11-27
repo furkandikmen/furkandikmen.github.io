@@ -209,7 +209,7 @@ permalink: /publications/
       target="_blank"
       rel="noopener noreferrer"
     >
-      DOI
+      Preprint
     </a>
   </p>
 </article> 
