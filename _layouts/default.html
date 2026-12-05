@@ -35,19 +35,24 @@
     </header>
 
     {% if page.url == "/" %}
-    <section class="banner banner-home{% if site.banner_image %} has-image{% endif %}"{% if site.banner_image %} style="background-image: url('{{ site.banner_image | relative_url }}');"{% endif %}>
-      <div class="banner-inner">
-        <h1 class="banner-name">{{ site.banner_name }}</h1>
-        <p class="banner-degree">{{ site.banner_degree }}</p>
-        <p class="banner-affiliation">{{ site.banner_affiliation }}</p>
+    {% assign header_style = site.header_style | default: "tint" %}
+    <section class="hero header-{{ header_style }}">
+      <div class="container hero-inner">
+        <img class="hero-photo" src="{{ site.avatar | relative_url }}" alt="Photo of {{ site.banner_name }}" width="140" height="140">
+        <div class="hero-text">
+          <h1 class="hero-name">{{ site.banner_name }}</h1>
+          <p class="hero-degree">{{ site.banner_degree }}</p>
+          <p class="hero-affiliation">{{ site.banner_affiliation }}</p>
+        </div>
       </div>
     </section>
     {% elsif page.layout == "page" %}
-    <section class="banner banner-page{% if site.banner_image %} has-image{% endif %}"{% if site.banner_image %} style="background-image: url('{{ site.banner_image | relative_url }}');"{% endif %}>
-      <div class="banner-inner">
-        <h1 class="banner-title">{{ page.title }}</h1>
+    {% assign header_style = site.header_style | default: "tint" %}
+    <header class="page-header header-{{ header_style }}">
+      <div class="container">
+        <h1 class="page-title">{{ page.title }}</h1>
       </div>
-    </section>
+    </header>
     {% endif %}
 
     <main id="main" class="site-main" role="main">

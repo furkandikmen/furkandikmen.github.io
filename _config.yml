@@ -18,14 +18,15 @@ avatar: /images/PROFILEE.jpg
 # Flags below are optional
 #
 
-# Banner text (shown on the homepage banner, like the Google Sites version)
+# The band at the top of every page:
+#   tint  a very light indigo band with dark text
+#   dark  a deep indigo band with white text
+header_style: tint
+
+# Text at the top of the homepage, next to your photo (the photo is "avatar" above)
 banner_name: Furkan Dikmen
 banner_degree: Dr. in Language Sciences - Linguistics
 banner_affiliation: Université Côte d'Azur, CNRS
-
-# Optional banner picture. Leave empty for a plain color banner.
-# To use a picture, put it in the images folder and write its path, e.g. /images/banner.jpg
-banner_image:
 
 # Menu at the top of every page (order = order in the menu)
 navigation:

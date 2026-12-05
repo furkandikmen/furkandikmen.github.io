@@ -12,18 +12,17 @@
 :root {
   color-scheme: light;
 
-  --page: #fdfcfa;          /* page background, a very light warm white */
-  --soft: #f6f3ee;          /* footer and boxes */
-  --text: #2a2723;          /* main text */
-  --muted: #6b655d;         /* secondary text */
-  --faint: #746d64;         /* years and small labels */
-  --line: #ebe6df;          /* thin lines between rows */
-  --line-strong: #d8d0c5;   /* lines under headings */
+  --page: #ffffff;          /* page background */
+  --soft: #f7f7fa;          /* footer and boxes */
+  --text: #16161d;          /* main text */
+  --muted: #5b5b6b;         /* secondary text */
+  --faint: #6b6b78;         /* years and small labels */
+  --line: #ececf1;          /* thin lines between rows */
+  --line-strong: #d9d9e3;   /* lines under headings */
 
-  --accent: #8a5a2b;        /* bronze: underlines, marks, active menu item */
-  --accent-dark: #6e4621;   /* bronze on hover */
-  --accent-soft: rgba(138, 90, 43, 0.4);
-  --banner: #74502c;        /* banner color */
+  --accent: #3730a3;        /* deep indigo: underlines, marks, active menu item */
+  --accent-dark: #29237f;   /* indigo on hover */
+  --accent-soft: rgba(55, 48, 163, 0.35);
 
   --content-width: 860px;
   --wide-width: 1120px;
@@ -105,7 +104,7 @@ table td {
 }
 
 ::selection {
-  background: rgba(138, 90, 43, 0.18);
+  background: rgba(55, 48, 163, 0.14);
 }
 
 .container {
@@ -201,7 +200,7 @@ table td {
   position: relative;
   display: block;
   padding: 20px 12px;
-  color: #4a4640;
+  color: #3f3f4d;
   font-size: 0.95rem;
   line-height: 1.2;
   transition: color 0.15s ease;
@@ -274,68 +273,88 @@ table td {
 .menu-icon::before { top: -6px; }
 .menu-icon::after { top: 6px; }
 
-/* ---------- Banner ---------- */
+/* ---------- Header band: homepage (photo and name) and page titles ---------- */
 
-.banner {
-  position: relative;
-  color: #ffffff;
-  text-align: center;
-  background-color: var(--banner);
-  background-size: cover;
-  background-position: center;
+.hero,
+.page-header {
+  border-bottom: 1px solid var(--line);
 }
 
-.banner.has-image::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: rgba(40, 26, 12, 0.5);
+.header-tint {
+  background: #f3f3fa;
 }
 
-.banner-inner {
-  position: relative;
-  max-width: var(--content-width);
-  margin: 0 auto;
-  padding: 0 24px;
+.header-dark {
+  background: #1e1b4b;
+  border-bottom-color: #1e1b4b;
 }
 
-.banner-home {
-  padding: 84px 0 76px;
+.hero-inner {
+  display: flex;
+  align-items: center;
+  gap: 2.25rem;
+  padding-top: 52px;
+  padding-bottom: 52px;
 }
 
-.banner-page {
-  padding: 48px 0 44px;
+.hero-photo {
+  flex: 0 0 auto;
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center 30%;
+  box-shadow: 0 0 0 4px #ffffff;
 }
 
-.banner h1,
-.banner p {
-  color: #ffffff;
+.header-dark .hero-photo {
+  box-shadow: 0 0 0 4px rgba(255, 255, 255, 0.14);
+}
+
+.hero-name {
   margin: 0;
+  font-size: 2.7rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
 }
 
-.banner-name {
-  font-size: 2.8rem;
-  font-weight: 400;
-  letter-spacing: 0.01em;
+.hero-degree {
+  margin: 0.6rem 0 0;
+  color: var(--muted);
+  font-size: 1.15rem;
 }
 
-.banner-degree {
-  margin-top: 14px !important;
-  font-size: 1.25rem;
-  color: rgba(255, 255, 255, 0.92) !important;
+.hero-affiliation {
+  margin: 0.15rem 0 0;
+  color: var(--faint);
+  font-size: 1rem;
 }
 
-.banner-affiliation {
-  margin-top: 4px !important;
-  font-size: 1.05rem;
-  color: rgba(255, 255, 255, 0.78) !important;
-  letter-spacing: 0.02em;
+.page-header .container {
+  padding-top: 44px;
+  padding-bottom: 38px;
 }
 
-.banner-title {
-  font-size: 2.2rem;
-  font-weight: 400;
-  letter-spacing: 0.01em;
+.page-title {
+  margin: 0;
+  font-size: 2.4rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+}
+
+.header-dark .hero-name,
+.header-dark .page-title {
+  color: #ffffff;
+}
+
+.header-dark .hero-degree {
+  color: rgba(255, 255, 255, 0.86);
+}
+
+.header-dark .hero-affiliation {
+  color: rgba(255, 255, 255, 0.72);
 }
 
 /* ---------- Main content ---------- */
@@ -343,6 +362,14 @@ table td {
 .site-main {
   flex: 1 0 auto;
   padding: 48px 0 72px;
+}
+
+.hero + .site-main {
+  padding-top: 44px;
+}
+
+.page-header + .site-main {
+  padding-top: 40px;
 }
 
 .entry > :first-child,
@@ -384,24 +411,15 @@ table td {
 
 /* Homepage */
 
-.home-intro {
-  display: grid;
-  grid-template-columns: 200px minmax(0, 1fr);
-  gap: 40px;
-  align-items: start;
-}
-
-.home-photo {
-  display: block;
-  width: 200px;
-  height: 200px;
-  object-fit: cover;
-  object-position: center 30%;
-  border-radius: 6px;
-}
-
-.home-text h2 {
+.home-intro .list-heading {
   margin-top: 0;
+}
+
+.home-intro p {
+  max-width: 70ch;
+  margin-top: 1rem;
+  font-size: 1.05rem;
+  color: #2b2b36;
 }
 
 .quick-links {
@@ -488,7 +506,7 @@ table td {
 .list-filter:focus {
   outline: none;
   border-color: var(--accent);
-  box-shadow: 0 0 0 3px rgba(138, 90, 43, 0.14);
+  box-shadow: 0 0 0 3px rgba(55, 48, 163, 0.14);
 }
 
 /* One row: year on the left, entry on the right */
@@ -651,7 +669,7 @@ table td {
 
 .teaching-intro {
   margin: 0 0 0.5rem;
-  color: #4a4640;
+  color: #3f3f4d;
   font-size: 1.02rem;
 }
 
@@ -687,7 +705,7 @@ table td {
   gap: 1rem;
   align-items: baseline;
   padding: 0.5rem 0;
-  border-top: 1px solid #f1ede7;
+  border-top: 1px solid #f0f0f4;
 }
 
 .course-row:first-child {
@@ -870,51 +888,46 @@ table td {
     padding: 0 20px;
   }
 
-  .banner-home {
-    padding: 56px 0 52px;
+  .hero-inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.1rem;
+    padding-top: 34px;
+    padding-bottom: 32px;
   }
 
-  .banner-page {
-    padding: 34px 0 30px;
+  .hero-photo {
+    width: 112px;
+    height: 112px;
   }
 
-  .banner-name {
-    font-size: 2.2rem;
+  .hero-name {
+    font-size: 2.1rem;
   }
 
-  .banner-degree {
-    font-size: 1.1rem;
+  .hero-degree {
+    font-size: 1.05rem;
   }
 
-  .banner-affiliation {
-    font-size: 1rem;
+  .page-header .container {
+    padding-top: 30px;
+    padding-bottom: 26px;
   }
 
-  .banner-title {
-    font-size: 1.8rem;
+  .page-title {
+    font-size: 1.9rem;
   }
 
   .site-main {
     padding: 32px 0 56px;
   }
 
-  .home-intro {
-    grid-template-columns: 1fr;
-    gap: 24px;
-    justify-items: center;
+  .hero + .site-main {
+    padding-top: 32px;
   }
 
-  .home-photo {
-    width: 160px;
-    height: 160px;
-  }
-
-  .home-text h2 {
-    text-align: center;
-  }
-
-  .quick-links {
-    justify-content: center;
+  .page-header + .site-main {
+    padding-top: 28px;
   }
 
   .cv-embed {
