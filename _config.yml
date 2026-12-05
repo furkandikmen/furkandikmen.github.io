@@ -18,12 +18,13 @@ avatar: /images/PROFILEE.jpg
 # Flags below are optional
 #
 
-# The band at the top of every page:
-#   tint  a very light indigo band with dark text
-#   dark  a deep indigo band with white text
-header_style: tint
+# Colors of the banner at the top of every page: it fades from the first color (left)
+# to the second (right). Use the same code twice for a plain color.
+# Any color code works, e.g. "#1d3557" and "#2f5d8a" (deep navy), "#0f4c5c" twice (deep teal)
+banner_color: "#005f9e"
+banner_color_2: "#1b8fd0"
 
-# Text at the top of the homepage, next to your photo (the photo is "avatar" above)
+# Text in the banner on the homepage (your photo is "avatar" above)
 banner_name: Furkan Dikmen
 banner_degree: Dr. in Language Sciences - Linguistics
 banner_affiliation: Université Côte d'Azur, CNRS
