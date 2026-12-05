@@ -5,10 +5,11 @@
 <div class="entry">
   {% if include.show_year %}<p class="entry-when">{{ include.item.year }}</p>{% endif %}
 
-  <h3 class="entry-title">
-    {{ include.item.title | markdownify | remove: "<p>" | remove: "</p>" | strip }}
-    {% if include.item.type %}{% unless include.hide_badge contains include.item.type %}<span class="badge badge-{{ include.item.type | slugify }}">{{ include.item.type }}</span>{% endunless %}{% endif %}
-  </h3>
+  {% if include.item.type %}{% unless include.hide_badge contains include.item.type %}
+  <p class="entry-label label-{{ include.item.type | slugify }}">{{ include.item.type }}</p>
+  {% endunless %}{% endif %}
+
+  <h3 class="entry-title">{{ include.item.title | markdownify | remove: "<p>" | remove: "</p>" | strip }}</h3>
 
   {% if include.item.info %}
   <p class="entry-meta">{{ include.item.info | markdownify | remove: "<p>" | remove: "</p>" | strip | replace: "Furkan Dikmen", "<strong>Furkan Dikmen</strong>" }}</p>

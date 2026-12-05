@@ -3,15 +3,18 @@
 # HOW TO EDIT
 # Each entry starts with "- year:". To add one, copy an existing entry,
 # paste it at the top of its year, and change the text.
-# Entries appear on the page in the same order as in this file,
-# grouped under their year. Put the newest at the top.
+# Within each section, entries appear in the same order as in this file.
+# Put the newest at the top.
 #
 #   year   e.g. 2026
 #   title  the title. Write *word* for italics.
-#   type   the small label after the title: Talk, Poster, Invited talk or Upcoming
+#   type   Talk, Invited talk, Poster or Upcoming.
+#          This decides the section on the page (invited talks, talks, posters).
+#          "Upcoming" goes under Talks and shows a small UPCOMING label.
 #   info   authors, then the event, city, country. Write *text* for italics.
 #          "Furkan Dikmen" is made bold automatically.
-#   links  buttons under the entry (label + address). Delete the whole "links:" part for none.
+#   links  links under the entry (label + address). Delete the whole "links:" part for none.
+#          PDF, Handout, Abstract, Slides and Poster get a document icon, other labels an arrow.
 #
 # Keep the double quotes around the text, and keep the spaces at the start of each line.
 

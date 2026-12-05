@@ -1,0 +1,19 @@
+{% comment %}
+  The Presentations page. The content comes from _data/presentations.yml.
+  "presentations_grouping" in _config.yml chooses between sections by type and groups by year.
+  You don't need to edit this file.
+{% endcomment %}
+{% if site.presentations_grouping == "year" %}
+  {% include timeline-list.html items=site.data.presentations filter_label="Filter presentations" %}
+{% else %}
+<div class="entry-list by-type">
+  <div class="toolbar">
+    <input class="list-filter" type="search" placeholder="Filter by title, author, event…" aria-label="Filter presentations">
+  </div>
+  {% include presentation-section.html key="invited" title="Invited talks" %}
+  {% include presentation-section.html key="talks" title="Talks" %}
+  {% include presentation-section.html key="posters" title="Posters" %}
+  {% include presentation-section.html key="other" title="Other presentations" %}
+</div>
+{% include list-filter-script.html %}
+{% endif %}

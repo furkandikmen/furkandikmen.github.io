@@ -1,13 +1,18 @@
 {% comment %}
-  Small text links under an entry, separated by dots. You don't need to edit this file.
+  Small links under an entry, each with an icon:
+  a document for PDF, Preprint, Handout, Abstract, Slides and Poster, an envelope for email,
+  and an arrow for everything else (DOI, Paper, Program ...). You don't need to edit this file.
 {% endcomment %}
+{% assign doc_labels = "PDF,Preprint,Handout,Abstract,Slides,Poster" | split: "," %}
 <p class="entry-links">
   {% for link in include.links %}
-  {% unless forloop.first %}<span class="sep" aria-hidden="true">·</span>{% endunless %}
   {% if link.url contains "mailto:" %}
-  <a href="{{ link.url }}">{{ link.label }}</a> <span class="plain-email">{{ link.url | remove: "mailto:" }}</span>
+  <a class="link link-mail" href="{{ link.url }}"><span class="link-text">{{ link.label }}</span></a>
+  <span class="plain-email">{{ link.url | remove: "mailto:" }}</span>
+  {% elsif doc_labels contains link.label %}
+  <a class="link link-doc" href="{{ link.url }}" target="_blank" rel="noopener noreferrer"><span class="link-text">{{ link.label }}</span></a>
   {% else %}
-  <a href="{{ link.url }}" target="_blank" rel="noopener noreferrer">{{ link.label }}</a>
+  <a class="link link-out" href="{{ link.url }}" target="_blank" rel="noopener noreferrer"><span class="link-text">{{ link.label }}</span></a>
   {% endif %}
   {% endfor %}
 </p>

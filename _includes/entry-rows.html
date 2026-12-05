@@ -1,0 +1,12 @@
+{% comment %}
+  A simple list with the year on every row (used for project events).
+  You don't need to edit this file.
+{% endcomment %}
+<div class="entry-list">
+  {% for item in include.items %}
+  <div class="entry-row">
+    <div class="entry-year">{{ item.year }}</div>
+    {% include timeline-item.html item=item hide_badge="" %}
+  </div>
+  {% endfor %}
+</div>

@@ -49,6 +49,11 @@ navigation:
 #   year  one group per year
 publications_grouping: type
 
+# How the Presentations page is organized:
+#   type  sections for invited talks, talks and posters
+#   year  one group per year
+presentations_grouping: type
+
 # Contact details shown at the bottom of every page
 contact_email: furkan.dikmen@etu.univ-cotedazur.fr
 

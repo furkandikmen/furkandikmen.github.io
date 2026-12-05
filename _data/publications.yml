@@ -12,8 +12,9 @@
 #   info      authors and venue, in this pattern
 #             Authors. *Venue* volume(issue), pages. Publisher.
 #             Write *text* for italics. "Furkan Dikmen" is made bold automatically.
-#   links     buttons under the entry (label + address). Delete the whole "links:" part for none.
+#   links     links under the entry (label + address). Delete the whole "links:" part for none.
 #             Use the label "DOI" only for https://doi.org/... addresses.
+#             PDF and Preprint get a document icon, other labels an arrow.
 #
 # Keep the double quotes around the text, and keep the spaces at the start of each line.
 # To list the page by year instead of by type, see "publications_grouping" in _config.yml.

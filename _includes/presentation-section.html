@@ -1,0 +1,28 @@
+{% comment %}
+  One section of the Presentations page (e.g. Talks), newest first.
+  Which section a presentation goes to depends on its "type" in _data/presentations.yml:
+  "Invited talk" or "Keynote" go to Invited talks, "Talk" or "Upcoming" (or no type) to Talks,
+  "Poster" to Posters. You don't need to edit this file.
+{% endcomment %}
+{% capture rows %}
+{% for talk in site.data.presentations %}
+  {% assign section_key = "other" %}
+  {% if talk.type == "Talk" or talk.type == "Upcoming" %}{% assign section_key = "talks" %}{% endif %}
+  {% unless talk.type %}{% assign section_key = "talks" %}{% endunless %}
+  {% if talk.type == "Invited talk" or talk.type == "Keynote" %}{% assign section_key = "invited" %}{% endif %}
+  {% if talk.type == "Poster" %}{% assign section_key = "posters" %}{% endif %}
+  {% if section_key == include.key %}
+  <div class="entry-row">
+    <div class="entry-year">{{ talk.year }}</div>
+    {% include timeline-item.html item=talk hide_badge="Talk,Invited talk,Keynote,Poster" %}
+  </div>
+  {% endif %}
+{% endfor %}
+{% endcapture %}
+{% assign rows_check = rows | strip %}
+{% if rows_check != "" %}
+<section class="entry-group">
+  <h2 class="list-heading">{{ include.title }}</h2>
+  {{ rows }}
+</section>
+{% endif %}
