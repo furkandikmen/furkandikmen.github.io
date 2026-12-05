@@ -1,0 +1,166 @@
+# PRESENTATIONS (shown on the Presentations page)
+#
+# HOW TO EDIT
+# Each entry starts with "- year:". To add one, copy an existing entry,
+# paste it where you want it, and change the text.
+# Entries appear on the page in the same order as in this file,
+# grouped under their year. Put the newest at the top.
+#
+#   year   the heading it goes under, e.g. 2026 or "Under review"
+#   title  the title. Write *word* for italics.
+#   type   the small label after the title, e.g. "Journal". Delete the line for no label.
+#   info   authors and venue. Write *text* for italics. "Furkan Dikmen" is made bold automatically.
+#   links  buttons under the entry (label + address). Delete the whole "links:" part for none.
+#
+# Keep the double quotes around the text, and keep the spaces at the start of each line.
+
+- year: 2026
+  title: "Turkish passives have implicit arguments"
+  type: "Talk"
+  info: "Furkan Dikmen, Ömer Demirok and Nikos Angelopoulos. Fifty-seventh North East Linguistics Society (NELS57), City University of New York, New York, USA. To be presented."
+
+- year: 2026
+  title: "Toward a typology of implicit arguments: Evidence from the Turkish passive."
+  type: "Talk"
+  info: "Nikos Angelopoulos, Ömer Demirok and Furkan Dikmen. Syntax and Semantics of Implicit Arguments (ImpArg), University of Graz, Austria."
+  links:
+    - label: "Program"
+      url: "https://sites.google.com/view/imparg-graz/program?authuser=0"
+    - label: "PDF"
+      url: "https://drive.google.com/file/d/1wJUmirQhk2XdpIGRp5ROk4INtmntYsGA/view"
+
+- year: 2026
+  title: "Truth and realization in propositional attitudes: French fear-clauses."
+  type: "Talk"
+  info: "Furkan Dikmen and Lena Baunaz. Rencontres autour de la linguistique formelle (RALFe 2026), Paris, France."
+  links:
+    - label: "Program"
+      url: "https://sites.google.com/view/ralfe2026/programme?authuser=0"
+
+- year: 2026
+  title: "Reporting experiences: (gibi) gel in Turkish."
+  type: "Talk"
+  info: "Furkan Dikmen. TU+11 (Workshop on Turkic and Languages in Contact with Turkic (TU+)), MIT, Cambridge, USA."
+  links:
+    - label: "Program"
+      url: "https://turkicworkshop.github.io/tu11/program.html"
+    - label: "PDF"
+      url: "https://furkandikmen.com/assets/presentations/TU_11_conference (3).pdf"
+
+- year: 2026
+  title: "Greek and Turkish passives: A comparative approach"
+  type: "Talk"
+  info: "Nikos Angelopoulos, Ömer Demirok and Furkan Dikmen. ALF 1 (Atelier de linguistique formelle / Atelier for formal linguistics), Université Paris 8/CNRS, Structures Formelles du Langage, Paris, France."
+  links:
+    - label: "Program"
+      url: "https://www.sfl.cnrs.fr/en/alf-1"
+    - label: "Handout"
+      url: "https://furkandikmen.com/assets/presentations/ALF_workshop_Paris.pdf"
+
+- year: 2026
+  title: "Seemings and beliefs"
+  type: "Talk"
+  info: "Furkan Dikmen. Conference of the Student Organization of Linguistics in Europe (ConSOLE34), Pavia, Italy."
+  links:
+    - label: "Program"
+      url: "https://console34.github.io/program/"
+
+- year: 2025
+  title: "French perception verbs are not equal"
+  type: "Talk"
+  info: "Furkan Dikmen, Lena Baunaz, Katerina Palasis. Going Romance 2025, Venice, Italy."
+  links:
+    - label: "PDF"
+      url: "https://furkandikmen.com/assets/presentations/GoingRomance%20(6).pdf"
+
+- year: 2025
+  title: "Finding objects of experiences"
+  type: "Poster"
+  info: "Furkan Dikmen. Sinn und Bedeutung 30 (SuB30), Frankfurt, Germany."
+  links:
+    - label: "Program"
+      url: "https://vicom.info/sub30-program-2/"
+
+- year: 2025
+  title: "Syllabic harmony in Turkish"
+  type: "Talk"
+  info: "Mehmet Can Dadan, Alper Canberk Balcı, Furkan Dikmen, Stefano Canalis. Presented in the OCP Workshop on Vowel Harmony (OCP22)."
+  links:
+    - label: "Event page"
+      url: "https://www.universiteitleiden.nl/en/events/2025/02/vowel-harmony"
+
+- year: 2024
+  title: "A novel account of Turkish singular and plural marking"
+  type: "Talk"
+  info: "Elena Guerzoni, Furkan Dikmen, Penka Stateva. 17th conference on Syntax, Phonology and Language Analysis (SinFonIJA 17)."
+  links:
+    - label: "Event page"
+      url: "https://sites.google.com/view/sinfonija-17/home?authuser=0"
+
+- year: 2024
+  title: "Believing p, discovering ¬p: *meğer* and epistemic shifts"
+  type: "Poster"
+  info: "Furkan Dikmen. Sinn und Bedeutung 29."
+  links:
+    - label: "PDF"
+      url: "https://furkandikmen.com/assets/presentations/DIKMEN%20.pdf"
+    - label: "Conference page"
+      url: "https://drive.google.com/file/d/1iVKxHEO0l1wIaTzoIHKD2u2d6qM9RGf5/view"
+
+- year: 2024
+  title: "What was believed, what was true: The case of *meğer*"
+  type: "Talk"
+  info: "Furkan Dikmen. Student Conference on Linguistics 2024."
+  links:
+    - label: "PDF"
+      url: "https://furkandikmen.com/assets/presentations/SCOL24.pdf"
+
+- year: 2023
+  title: "When tense shifts expressive presuppositions: *hani* and monstrous semantics"
+  type: "Talk"
+  info: "Furkan Dikmen, Elena Guerzoni, Ömer Demirok. Tu+8."
+  links:
+    - label: "Handout"
+      url: "https://furkandikmen.com/assets/presentations/TU+8%20(3).pdf"
+    - label: "Abstract"
+      url: "https://furkandikmen.com/assets/presentations/Tu+8-Dikmen,%20Guerzoni%20&%20Demirok%20(1).pdf"
+
+- year: 2022
+  title: "Adjectival Diminutives in Turkish"
+  type: "Talk"
+  info: "Ümit Atlamaz, Furkan Dikmen. DMTD Workshop series & WAFL16."
+  links:
+    - label: "PDF"
+      url: "https://furkandikmen.com/assets/presentations/Adjectival_Dimunitives.pdf"
+
+- year: 2021
+  title: "Compounding with a polymorphic deverbalizer in Turkish"
+  type: "Talk"
+  info: "Furkan Dikmen, Ömer Demirok, Balkız Öztürk. 9th Workshop on Nominalizations (JeNOM 9)."
+  links:
+    - label: "Program"
+      url: "https://sites.google.com/view/nominalizations-jenom9/program"
+
+- year: 2021
+  title: "Modifying result states in Turkish"
+  type: "Poster"
+  info: "Furkan Dikmen, Ömer Demirok. Semantics and Linguistic Theory (SALT 31)."
+  links:
+    - label: "OSF"
+      url: "https://osf.io/g8da5/"
+
+- year: 2020
+  title: "Palatalized Turkish consonants and vowel harmony"
+  type: "Talk"
+  info: "Stefano Canalis, Furkan Dikmen. The 5th workshop on Turkic and languages in contact with Turkic (Tu+5)."
+  links:
+    - label: "PDF"
+      url: "https://bpb-us-w2.wpmucdn.com/sites.udel.edu/dist/1/9450/files/2019/12/tunamed.pdf"
+
+- year: 2019
+  title: "The semantics of the associative -lAr in Turkish"
+  type: "Poster"
+  info: "Furkan Dikmen. Workshop on Altaic Formal Linguistics 15 (WAFL 2019)."
+  links:
+    - label: "PDF"
+      url: "https://furkandikmen.com/assets/presentations/WAFL%2015-Furkan%20Dikmen.pdf"

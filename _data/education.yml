@@ -1,0 +1,31 @@
+# EDUCATION (shown on the Education page)
+#
+# HOW TO EDIT
+# Each degree starts with "- year:". Copy one to add a new degree, newest at the top.
+#
+#   year          shown above the degree
+#   degree        the degree name (shown in bold)
+#   details       university, supervisor, GPA ...
+#   thesis_label  e.g. "Dissertation" or "Thesis". Delete the three thesis lines if there is none.
+#   thesis_title  the title (shown in italics, as a link)
+#   thesis_url    the link address
+#
+# Keep the double quotes around the text, and keep the spaces at the start of each line.
+
+- year: 2026
+  degree: "PhD in Language Sciences - Linguistics"
+  details: "Université Côte d’Azur · Supervisor: Friederike Moltmann"
+  thesis_label: "Dissertation"
+  thesis_title: "Truthmaker semantics, attitudes and experiences"
+  thesis_url: "https://cnrs.hal.science/tel-05740309/"
+
+- year: 2020
+  degree: "MA in Linguistics"
+  details: "Boğaziçi University · Supervisor: Balkız Öztürk · GPA: 4.00"
+  thesis_label: "Thesis"
+  thesis_title: "A uniform account of personal and impersonal passives in Turkish"
+  thesis_url: "https://digitalarchive.library.bogazici.edu.tr/items/bf5a5f09-9a38-4fe1-83bd-106d0946df6f/full"
+
+- year: 2017
+  degree: "BA in English Language & Comparative Literature"
+  details: "Koç University · GPA: 4.00 (summa cum laude)"

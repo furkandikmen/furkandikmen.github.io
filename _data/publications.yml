@@ -1,0 +1,149 @@
+# PUBLICATIONS (shown on the Publications page)
+#
+# HOW TO EDIT
+# Each entry starts with "- year:". To add one, copy an existing entry,
+# paste it where you want it, and change the text.
+# Entries appear on the page in the same order as in this file,
+# grouped under their year. Put the newest at the top.
+#
+#   year   the heading it goes under, e.g. 2026 or "Under review"
+#   title  the title. Write *word* for italics.
+#   type   the small label after the title, e.g. "Journal". Delete the line for no label.
+#   info   authors and venue. Write *text* for italics. "Furkan Dikmen" is made bold automatically.
+#   links  buttons under the entry (label + address). Delete the whole "links:" part for none.
+#
+# Keep the double quotes around the text, and keep the spaces at the start of each line.
+
+- year: 2026
+  title: "What you see is not what you hear."
+  type: "Squib"
+  info: "Furkan Dikmen and Lena Baunaz *Glossa (2026)*."
+  links:
+    - label: "Preprint"
+      url: "https://furkandikmen.com/assets/publications/main text.pdf"
+
+- year: 2026
+  title: "Finding objects of experiences"
+  type: "Proceedings"
+  info: "Furkan Dikmen. *the Proceedings of Sinn und Bedeutung 30 (2026)*."
+  links:
+    - label: "DOI"
+      url: "https://doi.org/10.18148/sub/2026.v30.1333"
+
+- year: 2025
+  title: "Derivational Affixes as Heads and Phrases: Evidence from Turkish Diminutives"
+  type: "Journal"
+  info: "Ümit Atlamaz, and Furkan Dikmen. *Morphology (2025)*."
+  links:
+    - label: "DOI"
+      url: "https://rdcu.be/eQufz"
+
+- year: 2025
+  title: "Believing p, discovering ¬p: *meğer* and epistemic shifts"
+  type: "Proceedings"
+  info: "Furkan Dikmen. *Proceedings of Sinn und Bedeutung 29*."
+  links:
+    - label: "DOI"
+      url: "https://ojs.ub.uni-konstanz.de/sub/index.php/sub/article/view/1220"
+
+- year: 2025
+  title: "Decomposing habituals"
+  type: "Book chapter"
+  info: "Furkan Dikmen, Ömer Demirok. *Nanosyntax and the Lexicalisation Algorithm*, ed. Pavel Caha, Karen De Clercq, Guido Vanden Wyngaerd. Oxford University Press."
+  links:
+    - label: "DOI"
+      url: "https://doi.org/10.1093/9780198947158.003.0004"
+
+- year: 2025
+  title: "The role of plans for qua-events and their effects on part-structure"
+  type: "Proceedings"
+  info: "Pierre Ardisson, Furkan Dikmen, Friederike Moltmann, Kalle Müller. *Proceedings of the 15th International Conference on Formal Ontology in Information Systems (FOIS)*. IOS Press."
+  links:
+    - label: "DOI"
+      url: "https://ebooks.iospress.nl/doi/10.3233/FAIA250485"
+
+- year: 2024
+  title: "On the non-actuality inferences in Turkish avertives"
+  type: "Journal"
+  info: "Furkan Dikmen, Ömer Demirok. *Journal of Linguistics Research*."
+  links:
+    - label: "DOI"
+      url: "https://doi.org/10.18492/dad.1448720"
+
+- year: 2024
+  title: "Türkçede orta ve nedensiz yapılar üzerine bir inceleme [An investigation of middle and anticausative constructions in Turkish]"
+  type: "Book chapter"
+  info: "Furkan Dikmen, Sercan Karakaş, Sumru Özsoy (2024). *Dilbilimde Güncel Tartışmalar-4*. Dilbilim Derneği Yayınları."
+  links:
+    - label: "Email me"
+      url: "mailto:furkan.dikmen@etu.univ-cotedazur.fr"
+
+- year: 2024
+  title: "When tense shifts presuppositions: *hani* and monstrous semantics"
+  type: "Journal"
+  info: "Furkan Dikmen, Elena Guerzoni, Ömer Demirok. *Natural Language Semantics*."
+  links:
+    - label: "DOI"
+      url: "https://doi.org/10.1007/s11050-023-09215-y"
+
+- year: 2023
+  title: "Revisiting Agent Pseudo-Incorporation in Turkish: A Dependent Case Theoretic Perspective"
+  type: "Journal"
+  info: "Furkan Dikmen, Ömer Demirok, Ümit Atlamaz. *The Linguistic Review*."
+  links:
+    - label: "DOI"
+      url: "https://doi.org/10.1515/tlr-2023-2011"
+
+- year: 2023
+  title: "Compounding with a polymorphic deverbaliser in Turkish"
+  type: "Journal"
+  info: "Furkan Dikmen, Ömer Demirok. *Roczniki Humanistyczne*, 71(11)."
+  links:
+    - label: "DOI"
+      url: "https://doi.org/10.18290/rh237111-4s"
+
+- year: 2022
+  title: "How can a language have double passives but lack antipassives?"
+  type: "Journal"
+  info: "Furkan Dikmen, Ömer Demirok, Balkız Öztürk. *Glossa: a journal of general linguistics*, 7(1)."
+  links:
+    - label: "DOI"
+      url: "https://www.glossa-journal.org/article/id/6553/"
+
+- year: 2021
+  title: "Modifying result states in Turkish"
+  type: "Proceedings"
+  info: "Furkan Dikmen, Ömer Demirok. *Semantics and Linguistic Theory 31*, pp. 42–60."
+  links:
+    - label: "DOI"
+      url: "https://journals.linguisticsociety.org/proceedings/index.php/SALT/article/view/31.003"
+
+- year: 2021
+  title: "Turkish palatalized consonants"
+  type: "Proceedings"
+  info: "Stefano Canalis, Furkan Dikmen. *Proceedings of the Workshop on Turkic and Languages in Contact with Turkic (Tu+5)*, pp. 41–55."
+  links:
+    - label: "DOI"
+      url: "https://journals.linguisticsociety.org/proceedings/index.php/tu/article/view/4781"
+
+- year: 2021
+  title: "Associative plurality in Turkish"
+  type: "Proceedings"
+  info: "Furkan Dikmen. *Proceedings of the 15th Workshop on Altaic Formal Linguistics (WAFL15)*, pp. 15–27."
+  links:
+    - label: "Preprint"
+      url: "https://furkandikmen.com/assets/publications/Associative_plurality_in_Turkish.pdf"
+    - label: "Series"
+      url: "http://mitwpl.mit.edu/catalog/mwpl93/"
+
+- year: "Under review"
+  title: "Conclusions, requirements, intentions: what’s in a decision?"
+  info: "Furkan Dikmen, Lena Baunaz and Genoveva Puskás, under review in Languages"
+
+- year: "Under review"
+  title: "What you see is not what you hear"
+  info: "Furkan Dikmen and Lena Baunaz, squib conditionally accepted in Glossa"
+
+- year: "Under review"
+  title: "Truth and realization in attitudes: French fear clauses"
+  info: "Furkan Dikmen and Lena Baunaz, under review in Studia Linguistica for a special issue"

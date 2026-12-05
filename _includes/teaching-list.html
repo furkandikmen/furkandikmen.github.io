@@ -1,0 +1,37 @@
+{% comment %}
+  The Teaching page. The content comes from _data/teaching.yml. You don't need to edit this file.
+{% endcomment %}
+{% assign teaching = site.data.teaching %}
+<div class="page-teaching">
+  {% if teaching.intro %}
+  <div class="teaching-intro">
+    <p>{{ teaching.intro | markdownify | remove: "<p>" | remove: "</p>" | strip }}</p>
+  </div>
+  {% endif %}
+
+  {% for section in teaching.sections %}
+  <section class="teaching-block">
+    <h2>{{ section.heading }}</h2>
+
+    {% for card in section.cards %}
+    <div class="teaching-card">
+      <h3 class="teaching-title">{{ card.title }}</h3>
+      {% if card.place %}<p class="teaching-place">{{ card.place }}</p>{% endif %}
+      {% if card.note %}<p>{{ card.note | markdownify | remove: "<p>" | remove: "</p>" | strip }}</p>{% endif %}
+      {% for term in card.terms %}<span class="tag">{{ term }}</span> {% endfor %}
+
+      {% if card.items %}
+      <ul class="course-list">
+        {% for entry in card.items %}
+        <li>
+          {% if entry.code %}<strong>{{ entry.code }}:</strong> {% endif %}{{ entry.name }}
+          {% for term in entry.terms %}<span class="tag">{{ term }}</span> {% endfor %}
+        </li>
+        {% endfor %}
+      </ul>
+      {% endif %}
+    </div>
+    {% endfor %}
+  </section>
+  {% endfor %}
+</div>

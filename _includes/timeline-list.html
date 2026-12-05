@@ -1,0 +1,40 @@
+{% comment %}
+  A searchable list grouped by year. Used by the Publications and Presentations pages.
+  The content comes from the files in the _data folder. You don't need to edit this file.
+{% endcomment %}
+<div class="timeline-page">
+  <div class="toolbar">
+    <input class="list-filter" type="search" placeholder="Filter by title, author, venue…" aria-label="{{ include.label }}">
+  </div>
+
+  <section class="timeline">
+    {% assign groups = include.items | group_by: "year" %}
+    {% for group in groups %}
+    <div class="year-group">
+      <div class="year">{{ group.name }}</div>
+      {% for item in group.items %}
+        {% include timeline-item.html item=item %}
+      {% endfor %}
+    </div>
+    {% endfor %}
+  </section>
+</div>
+
+<script>
+  (function () {
+    var input = document.querySelector('.list-filter');
+    if (!input) return;
+    input.addEventListener('input', function () {
+      var q = input.value.toLowerCase().trim();
+      document.querySelectorAll('.year-group').forEach(function (group) {
+        var shown = 0;
+        group.querySelectorAll('.timeline-item').forEach(function (item) {
+          var match = item.textContent.toLowerCase().indexOf(q) !== -1;
+          item.style.display = match ? '' : 'none';
+          if (match) shown++;
+        });
+        group.style.display = shown ? '' : 'none';
+      });
+    });
+  })();
+</script>

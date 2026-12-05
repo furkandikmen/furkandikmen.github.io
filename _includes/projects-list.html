@@ -1,0 +1,32 @@
+{% comment %}
+  The Projects page. The content comes from _data/projects.yml. You don't need to edit this file.
+{% endcomment %}
+<div class="timeline-page page-projects">
+  {% for project in site.data.projects %}
+  <div class="card">
+    <h2>{{ project.title }}</h2>
+    {% if project.description %}<p>{{ project.description | markdownify | remove: "<p>" | remove: "</p>" | strip }}</p>{% endif %}
+    {% if project.links %}
+    <p class="links">
+      {% for link in project.links %}
+      <a href="{{ link.url }}" target="_blank" rel="noopener noreferrer">{{ link.label }}</a>
+      {% endfor %}
+    </p>
+    {% endif %}
+  </div>
+
+  {% if project.events %}
+  <section class="timeline">
+    {% assign groups = project.events | group_by: "year" %}
+    {% for group in groups %}
+    <div class="year-group">
+      <div class="year">{{ group.name }}</div>
+      {% for item in group.items %}
+        {% include timeline-item.html item=item %}
+      {% endfor %}
+    </div>
+    {% endfor %}
+  </section>
+  {% endif %}
+  {% endfor %}
+</div>

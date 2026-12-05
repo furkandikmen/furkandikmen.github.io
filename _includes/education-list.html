@@ -1,0 +1,21 @@
+{% comment %}
+  The Education page. The content comes from _data/education.yml. You don't need to edit this file.
+{% endcomment %}
+<div class="page-education">
+  <div class="edu">
+    {% for degree in site.data.education %}
+    <div class="edu-item">
+      <div class="dot" aria-hidden="true"></div>
+      <p class="year-label">{{ degree.year }}</p>
+      <h3>{{ degree.degree }}</h3>
+      <p class="meta">
+        {{ degree.details }}
+        {% if degree.thesis_title %}<br>
+        {{ degree.thesis_label }}:
+        <a href="{{ degree.thesis_url }}" target="_blank" rel="noopener noreferrer"><em>{{ degree.thesis_title }}</em></a>
+        {% endif %}
+      </p>
+    </div>
+    {% endfor %}
+  </div>
+</div>
