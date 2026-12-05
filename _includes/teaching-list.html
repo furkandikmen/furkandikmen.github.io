@@ -4,32 +4,38 @@
 {% assign teaching = site.data.teaching %}
 <div class="page-teaching">
   {% if teaching.intro %}
-  <div class="teaching-intro">
-    <p>{{ teaching.intro | markdownify | remove: "<p>" | remove: "</p>" | strip }}</p>
-  </div>
+  <p class="teaching-intro">{{ teaching.intro | markdownify | remove: "<p>" | remove: "</p>" | strip }}</p>
   {% endif %}
 
   {% for section in teaching.sections %}
-  <section class="teaching-block">
-    <h2>{{ section.heading }}</h2>
+  <section class="teaching-section">
+    <h2 class="list-heading">{{ section.heading }}</h2>
 
-    {% for card in section.cards %}
-    <div class="teaching-card">
-      <h3 class="teaching-title">{{ card.title }}</h3>
-      {% if card.place %}<p class="teaching-place">{{ card.place }}</p>{% endif %}
-      {% if card.note %}<p>{{ card.note | markdownify | remove: "<p>" | remove: "</p>" | strip }}</p>{% endif %}
-      {% for term in card.terms %}<span class="tag">{{ term }}</span> {% endfor %}
+    {% for group in section.groups %}
+    <div class="teaching-group">
+      <h3 class="teaching-group-title">{{ group.title }}{% if group.place %} <span class="teaching-place">{{ group.place }}</span>{% endif %}</h3>
 
-      {% if card.items %}
-      <ul class="course-list">
-        {% for entry in card.items %}
-        <li>
-          {% if entry.code %}<strong>{{ entry.code }}:</strong> {% endif %}{{ entry.name }}
-          {% for term in entry.terms %}<span class="tag">{{ term }}</span> {% endfor %}
+      <ul class="course-rows">
+        {% for course in group.courses %}
+        <li class="course-row{% unless course.code %} no-code{% endunless %}">
+          {% if course.code %}<span class="course-code">{{ course.code }}</span>{% endif %}
+          <span class="course-name">{{ course.name | markdownify | remove: "<p>" | remove: "</p>" | strip }}{% for link in course.links %} <a class="course-link" href="{{ link.url }}" target="_blank" rel="noopener noreferrer">{{ link.label }}</a>{% endfor %}</span>
+          <span class="course-terms">
+            {% assign term_count = course.terms | size %}
+            {% if term_count == 1 %}
+              {{ course.terms | first }}
+            {% elsif term_count > 1 %}
+              {% assign first_words = course.terms | first | split: " " %}
+              {% assign last_words = course.terms | last | split: " " %}
+              <details>
+                <summary>{% if first_words[1] == last_words[1] %}{{ first_words[1] }}{% else %}{{ first_words[1] }}–{{ last_words[1] }}{% endif %} · {{ term_count }} terms</summary>
+                <span class="term-list">{{ course.terms | join: ", " }}</span>
+              </details>
+            {% endif %}
+          </span>
         </li>
         {% endfor %}
       </ul>
-      {% endif %}
     </div>
     {% endfor %}
   </section>

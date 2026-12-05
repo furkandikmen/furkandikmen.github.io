@@ -1,40 +1,26 @@
 {% comment %}
-  A searchable list grouped by year. Used by the Publications and Presentations pages.
+  A list grouped by year, with the year in a column on the left.
+  Used by the Presentations and Projects pages (and Publications when grouped by year).
   The content comes from the files in the _data folder. You don't need to edit this file.
 {% endcomment %}
-<div class="timeline-page">
+<div class="entry-list">
+  {% if include.filter_label %}
   <div class="toolbar">
-    <input class="list-filter" type="search" placeholder="Filter by title, author, venue…" aria-label="{{ include.label }}">
+    <input class="list-filter" type="search" placeholder="Filter by title, author, venue…" aria-label="{{ include.filter_label }}">
   </div>
+  {% endif %}
 
-  <section class="timeline">
-    {% assign groups = include.items | group_by: "year" %}
-    {% for group in groups %}
-    <div class="year-group">
-      <div class="year">{{ group.name }}</div>
+  {% assign groups = include.items | group_by: "year" %}
+  {% for group in groups %}
+  <section class="entry-group year-row">
+    <h2 class="entry-year">{{ group.name }}</h2>
+    <div class="entry-stack">
       {% for item in group.items %}
-        {% include timeline-item.html item=item %}
+        {% include timeline-item.html item=item hide_badge="" %}
       {% endfor %}
     </div>
-    {% endfor %}
   </section>
+  {% endfor %}
 </div>
 
-<script>
-  (function () {
-    var input = document.querySelector('.list-filter');
-    if (!input) return;
-    input.addEventListener('input', function () {
-      var q = input.value.toLowerCase().trim();
-      document.querySelectorAll('.year-group').forEach(function (group) {
-        var shown = 0;
-        group.querySelectorAll('.timeline-item').forEach(function (item) {
-          var match = item.textContent.toLowerCase().indexOf(q) !== -1;
-          item.style.display = match ? '' : 'none';
-          if (match) shown++;
-        });
-        group.style.display = shown ? '' : 'none';
-      });
-    });
-  })();
-</script>
+{% if include.filter_label %}{% include list-filter-script.html %}{% endif %}

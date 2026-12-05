@@ -1,29 +1,18 @@
 {% comment %}
-  One entry in a timeline (publication, presentation or project event).
+  One entry (a publication, a presentation or a project event).
   The content comes from the files in the _data folder. You don't need to edit this file.
 {% endcomment %}
-<article class="timeline-item">
-  <div class="dot" aria-hidden="true"></div>
+<div class="entry">
+  {% if include.show_year %}<p class="entry-when">{{ include.item.year }}</p>{% endif %}
 
-  <h3>
+  <h3 class="entry-title">
     {{ include.item.title | markdownify | remove: "<p>" | remove: "</p>" | strip }}
-    {% if include.item.type %}<span class="badge">{{ include.item.type }}</span>{% endif %}
+    {% if include.item.type %}{% unless include.hide_badge contains include.item.type %}<span class="badge badge-{{ include.item.type | slugify }}">{{ include.item.type }}</span>{% endunless %}{% endif %}
   </h3>
 
   {% if include.item.info %}
-  <p class="meta">{{ include.item.info | markdownify | remove: "<p>" | remove: "</p>" | strip | replace: "Furkan Dikmen", "<strong>Furkan Dikmen</strong>" }}</p>
+  <p class="entry-meta">{{ include.item.info | markdownify | remove: "<p>" | remove: "</p>" | strip | replace: "Furkan Dikmen", "<strong>Furkan Dikmen</strong>" }}</p>
   {% endif %}
 
-  {% if include.item.links %}
-  <p class="links">
-    {% for link in include.item.links %}
-    {% if link.url contains "mailto:" %}
-    <a href="{{ link.url }}">{{ link.label }}</a>
-    <span class="plain-email">{{ link.url | remove: "mailto:" }}</span>
-    {% else %}
-    <a href="{{ link.url }}" target="_blank" rel="noopener noreferrer">{{ link.label }}</a>
-    {% endif %}
-    {% endfor %}
-  </p>
-  {% endif %}
-</article>
+  {% if include.item.links %}{% include entry-links.html links=include.item.links %}{% endif %}
+</div>

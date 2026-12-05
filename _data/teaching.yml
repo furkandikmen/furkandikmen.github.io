@@ -2,12 +2,20 @@
 #
 # HOW TO EDIT
 # "intro" is the paragraph at the top of the page.
-# The page has sections (Instructor, Lecturer, ...). Each section has cards.
-# A card has a title, a place, and optionally:
-#   note    an extra line. Write **text** for bold and *text* for italics.
-#   terms   the small blue labels, e.g. ["Fall 2026", "Spring 2027"]
-#   items   a list inside the card (roles or courses), each with its own terms.
-#           "code" is shown in bold before the name, e.g. LING101.
+# The page has sections (Instructor, Lecturer, Teaching assistant).
+# Each section has groups (usually one per university or program),
+# and each group lists courses or roles.
+#
+# A course or role has
+#   code   optional, shown in bold before the name, e.g. LING101
+#   name   the course or role name
+#   terms  the semesters, oldest first, e.g. ["Fall 2025", "Fall 2026"]
+#          One term is shown as it is. Several are shown as a year range,
+#          and visitors can click it to see the full list.
+#   links  optional small links after the name, e.g. a syllabus
+#          links:
+#            - label: "Syllabus"
+#              url: "/assets/syllabus/your-file.pdf"
 #
 # Keep the double quotes around the text, and keep the spaces at the start of each line.
 
@@ -15,31 +23,33 @@ intro: "I am teaching COGS500.01 at Boğaziçi University in Fall 2026. I have p
 
 sections:
   - heading: "Instructor"
-    cards:
-      - title: "COGS500.01-Introduction to cognitive science"
-        place: "Boğaziçi University"
-        terms: ["Fall 2026"]
+    groups:
+      - title: "Boğaziçi University"
+        courses:
+          - code: "COGS500"
+            name: "Introduction to Cognitive Science"
+            terms: ["Fall 2026"]
 
       - title: "Turkish Language and Culture Program"
         place: "Boğaziçi University"
-        items:
+        courses:
           - name: "Grammar Instructor"
             terms: ["Summer 2023"]
           - name: "Speaking Instructor"
             terms: ["Summer 2022"]
 
   - heading: "Lecturer"
-    cards:
+    groups:
       - title: "Morphopalooza Summer School"
         place: "Masaryk University, Brno"
-        note: "**Course:** Natural Language Ontology: How morphology helps (and doesn't)"
-        terms: ["Summer 2026"]
+        courses:
+          - name: "Natural Language Ontology: How morphology helps (and doesn't)"
+            terms: ["Summer 2026"]
 
-  - heading: "Teaching Assistant"
-    cards:
-      - title: "Teaching Assistantships"
-        place: "Boğaziçi University"
-        items:
+  - heading: "Teaching assistant"
+    groups:
+      - title: "Boğaziçi University"
+        courses:
           - code: "LING101"
             name: "Introduction to Language and Linguistics I"
             terms: ["Fall 2019", "Fall 2020", "Spring 2021", "Fall 2021", "Spring 2022", "Spring 2023"]

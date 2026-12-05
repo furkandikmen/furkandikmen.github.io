@@ -1,0 +1,27 @@
+{% comment %}
+  One section of the Publications page (e.g. Journal articles), newest first.
+  Which section a paper goes to depends on its "type" in _data/publications.yml.
+  You don't need to edit this file.
+{% endcomment %}
+{% capture rows %}
+{% for pub in site.data.publications %}
+  {% assign section_key = "other" %}
+  {% if pub.type == "Journal" or pub.type == "Squib" %}{% assign section_key = "journal" %}{% endif %}
+  {% if pub.type == "Book chapter" %}{% assign section_key = "chapter" %}{% endif %}
+  {% if pub.type == "Proceedings" %}{% assign section_key = "proceedings" %}{% endif %}
+  {% if pub.year == "Under review" %}{% assign section_key = "review" %}{% endif %}
+  {% if section_key == include.key %}
+  <div class="entry-row">
+    <div class="entry-year">{% unless pub.year == "Under review" %}{{ pub.year }}{% endunless %}</div>
+    {% include timeline-item.html item=pub hide_badge="Journal,Book chapter,Proceedings" %}
+  </div>
+  {% endif %}
+{% endfor %}
+{% endcapture %}
+{% assign rows_check = rows | strip %}
+{% if rows_check != "" %}
+<section class="entry-group">
+  <h2 class="list-heading">{{ include.title }}</h2>
+  {{ rows }}
+</section>
+{% endif %}

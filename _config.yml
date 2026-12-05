@@ -44,6 +44,11 @@ navigation:
   - title: Projects
     url: /projects/
 
+# How the Publications page is organized:
+#   type  sections for journal articles, book chapters, proceedings and papers under review
+#   year  one group per year
+publications_grouping: type
+
 # Contact details shown at the bottom of every page
 contact_email: furkan.dikmen@etu.univ-cotedazur.fr
 

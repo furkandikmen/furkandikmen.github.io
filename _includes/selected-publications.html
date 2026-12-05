@@ -1,0 +1,17 @@
+{% comment %}
+  "Selected publications" on the homepage: every paper marked "selected: true" in _data/publications.yml.
+  You don't need to edit this file.
+{% endcomment %}
+{% capture selected_rows %}
+{% for pub in site.data.publications %}
+  {% if pub.selected %}{% include timeline-item.html item=pub hide_badge="" show_year=true %}{% endif %}
+{% endfor %}
+{% endcapture %}
+{% assign selected_check = selected_rows | strip %}
+{% if selected_check != "" %}
+<section class="selected-pubs">
+  <h2 class="list-heading">Selected publications</h2>
+  {{ selected_rows }}
+  <p class="more-link"><a href="{{ '/publications/' | relative_url }}">All publications</a></p>
+</section>
+{% endif %}

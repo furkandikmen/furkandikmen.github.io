@@ -2,25 +2,26 @@
 #
 # HOW TO EDIT
 # Each entry starts with "- year:". To add one, copy an existing entry,
-# paste it where you want it, and change the text.
+# paste it at the top of its year, and change the text.
 # Entries appear on the page in the same order as in this file,
 # grouped under their year. Put the newest at the top.
 #
-#   year   the heading it goes under, e.g. 2026 or "Under review"
+#   year   e.g. 2026
 #   title  the title. Write *word* for italics.
-#   type   the small label after the title, e.g. "Journal". Delete the line for no label.
-#   info   authors and venue. Write *text* for italics. "Furkan Dikmen" is made bold automatically.
+#   type   the small label after the title: Talk, Poster, Invited talk or Upcoming
+#   info   authors, then the event, city, country. Write *text* for italics.
+#          "Furkan Dikmen" is made bold automatically.
 #   links  buttons under the entry (label + address). Delete the whole "links:" part for none.
 #
 # Keep the double quotes around the text, and keep the spaces at the start of each line.
 
 - year: 2026
   title: "Turkish passives have implicit arguments"
-  type: "Talk"
-  info: "Furkan Dikmen, Ömer Demirok and Nikos Angelopoulos. Fifty-seventh North East Linguistics Society (NELS57), City University of New York, New York, USA. To be presented."
+  type: "Upcoming"
+  info: "Furkan Dikmen, Ömer Demirok and Nikos Angelopoulos. Fifty-seventh North East Linguistics Society (NELS57), City University of New York, New York, USA."
 
 - year: 2026
-  title: "Toward a typology of implicit arguments: Evidence from the Turkish passive."
+  title: "Toward a typology of implicit arguments: Evidence from the Turkish passive"
   type: "Talk"
   info: "Nikos Angelopoulos, Ömer Demirok and Furkan Dikmen. Syntax and Semantics of Implicit Arguments (ImpArg), University of Graz, Austria."
   links:
@@ -30,7 +31,7 @@
       url: "https://drive.google.com/file/d/1wJUmirQhk2XdpIGRp5ROk4INtmntYsGA/view"
 
 - year: 2026
-  title: "Truth and realization in propositional attitudes: French fear-clauses."
+  title: "Truth and realization in propositional attitudes: French fear-clauses"
   type: "Talk"
   info: "Furkan Dikmen and Lena Baunaz. Rencontres autour de la linguistique formelle (RALFe 2026), Paris, France."
   links:
@@ -38,7 +39,7 @@
       url: "https://sites.google.com/view/ralfe2026/programme?authuser=0"
 
 - year: 2026
-  title: "Reporting experiences: (gibi) gel in Turkish."
+  title: "Reporting experiences: (gibi) gel in Turkish"
   type: "Talk"
   info: "Furkan Dikmen. TU+11 (Workshop on Turkic and Languages in Contact with Turkic (TU+)), MIT, Cambridge, USA."
   links:

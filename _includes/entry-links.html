@@ -1,0 +1,13 @@
+{% comment %}
+  Small text links under an entry, separated by dots. You don't need to edit this file.
+{% endcomment %}
+<p class="entry-links">
+  {% for link in include.links %}
+  {% unless forloop.first %}<span class="sep" aria-hidden="true">·</span>{% endunless %}
+  {% if link.url contains "mailto:" %}
+  <a href="{{ link.url }}">{{ link.label }}</a> <span class="plain-email">{{ link.url | remove: "mailto:" }}</span>
+  {% else %}
+  <a href="{{ link.url }}" target="_blank" rel="noopener noreferrer">{{ link.label }}</a>
+  {% endif %}
+  {% endfor %}
+</p>

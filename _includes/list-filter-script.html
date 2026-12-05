@@ -1,0 +1,19 @@
+<script>
+  (function () {
+    var input = document.querySelector('.list-filter');
+    if (!input) return;
+    function rowOf(entry) { return entry.closest('.entry-row') || entry; }
+    input.addEventListener('input', function () {
+      var q = input.value.toLowerCase().trim();
+      document.querySelectorAll('.entry-list .entry').forEach(function (entry) {
+        rowOf(entry).style.display = entry.textContent.toLowerCase().indexOf(q) !== -1 ? '' : 'none';
+      });
+      document.querySelectorAll('.entry-list .entry-group').forEach(function (group) {
+        var visible = Array.prototype.some.call(group.querySelectorAll('.entry'), function (entry) {
+          return rowOf(entry).style.display !== 'none';
+        });
+        group.style.display = visible ? '' : 'none';
+      });
+    });
+  })();
+</script>

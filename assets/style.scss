@@ -462,310 +462,286 @@ table tr:nth-child(2n) td {
   color: var(--muted);
 }
 
-/* ---------- Lists grouped by year: Publications, Presentations, Projects ---------- */
+/* ---------- Lists: Publications, Presentations, Projects, Education, Teaching ---------- */
 
-.timeline-page {
-  --ink: #111827;
-  --sub: #4b5563;
-  --ring: #dbe1e8;
-  --ring-strong: #cfd8e3;
-  --hover: #f8fafc;
-  --link: #2563eb;
-  color: #1f2937;
+.list-heading {
+  margin: 2.4rem 0 0;
+  padding-bottom: 0.5rem;
+  font-size: 1.35rem;
+  font-weight: 500;
+  border-bottom: 1px solid #c9d1db;
 }
 
-.timeline-page .toolbar {
+.entry-list > .toolbar + .entry-group .list-heading,
+.entry-list > .entry-group:first-child .list-heading {
+  margin-top: 0.5rem;
+}
+
+.teaching-intro + .teaching-section .list-heading {
+  margin-top: 1.75rem;
+}
+
+.toolbar {
   display: flex;
   justify-content: flex-end;
-  margin: 0.5rem 0 1.25rem;
+  margin: 0 0 0.75rem;
 }
 
-.timeline-page .list-filter {
-  width: 420px;
+.list-filter {
+  width: 320px;
   max-width: 100%;
-  padding: 0.55rem 0.7rem;
-  border: 1px solid var(--ring-strong);
-  border-radius: 0.5rem;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #d3d9e0;
+  border-radius: 6px;
   background: #ffffff;
-  color: var(--ink);
+  color: var(--text);
   font: inherit;
-  font-size: 1rem;
-  outline: none;
+  font-size: 0.95rem;
   -webkit-appearance: none;
   appearance: none;
 }
 
-.timeline-page .list-filter::placeholder {
-  color: #6b7280;
+.list-filter::placeholder {
+  color: #80868b;
 }
 
-.timeline-page .list-filter:focus {
-  border-color: #94a3b8;
-  box-shadow: 0 0 0 3px rgba(148, 163, 184, 0.18);
+.list-filter:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(31, 95, 168, 0.15);
 }
 
-.timeline-page .timeline {
-  position: relative;
-  margin: 1rem 0 3rem;
+/* One row: year on the left, entries on the right */
+
+.year-row,
+.entry-row {
+  display: grid;
+  grid-template-columns: 6.5rem minmax(0, 1fr);
+  gap: 1.5rem;
+  padding: 1.1rem 0;
+  border-top: 1px solid var(--line);
 }
 
-.timeline-page .timeline::before {
-  content: "";
-  position: absolute;
-  left: 1rem;
-  top: 0.25rem;
-  bottom: 0.25rem;
-  width: 2px;
-  background: var(--ring);
+.entry-list > .year-row:first-of-type,
+.list-heading + .entry-row {
+  border-top: none;
 }
 
-.timeline-page .year-group {
-  position: relative;
+.entry-year {
+  margin: 0;
+  padding-top: 0.1rem;
+  color: var(--muted);
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.45;
 }
 
-.timeline-page .year {
-  position: relative;
-  z-index: 1;
-  display: inline-block;
-  padding: 0.2rem 0.7rem;
-  margin: 2rem 0 0.7rem;
-  font-weight: 700;
-  letter-spacing: 0.02em;
-  line-height: 1;
-  color: var(--ink);
-  background: #ffffff;
-  border: 1px solid var(--ring);
-  border-radius: 999px;
+.entry-stack .entry + .entry {
+  margin-top: 1.25rem;
 }
 
-.timeline-page .timeline-item {
-  position: relative;
-  margin: 0 0 1rem;
-  padding: 0.25rem 0 0.35rem 2rem;
-  border-radius: 0.5rem;
+.entry-when {
+  margin: 0 0 0.15rem;
+  color: var(--muted);
+  font-size: 0.9rem;
 }
 
-.timeline-page .timeline-item:hover {
-  background: rgba(15, 23, 42, 0.04);
-}
-
-.timeline-page .dot {
-  position: absolute;
-  left: 0.5rem;
-  top: 0.85rem;
-  width: 0.8rem;
-  height: 0.8rem;
-  border-radius: 50%;
-  background: var(--ink);
-  box-shadow: 0 0 0 4px #ffffff;
-}
-
-.timeline-page .timeline-item h3 {
-  margin: 0 0 0.2rem 0;
+.entry-title {
+  margin: 0;
   font-size: 1.05rem;
-  line-height: 1.4;
-  color: var(--ink);
+  font-weight: 600;
+  line-height: 1.45;
 }
 
-.timeline-page .meta {
-  margin: 0 0 0.25rem 0;
-  color: var(--sub);
-  line-height: 1.6;
+.entry-meta {
+  margin: 0.2rem 0 0;
+  color: var(--muted);
+  font-size: 0.97rem;
+  line-height: 1.55;
 }
 
-.timeline-page .links {
-  margin: 0.35rem 0 0 0;
+.entry-meta strong {
+  color: var(--text);
+  font-weight: 600;
 }
 
-.timeline-page .links a {
-  display: inline-block;
-  margin: 0 0.45rem 0.35rem 0;
-  padding: 0.18rem 0.5rem;
-  font-size: 0.88rem;
-  text-decoration: none;
-  color: var(--link);
-  background: #ffffff;
-  border: 1px solid var(--ring-strong);
-  border-radius: 0.45rem;
+.entry-links {
+  margin: 0.3rem 0 0;
+  font-size: 0.93rem;
 }
 
-.timeline-page .links a:hover {
-  background: var(--hover);
+.entry-links .sep {
+  margin: 0 0.45rem;
+  color: #b3b9c0;
 }
 
-.timeline-page .badge {
-  display: inline-block;
-  margin-left: 0.45rem;
-  padding: 0.08rem 0.38rem;
-  font-size: 0.72rem;
-  font-weight: 400;
-  line-height: 1.2;
-  color: var(--ink);
-  border: 1px solid var(--ring-strong);
-  border-radius: 0.4rem;
-  vertical-align: middle;
-}
-
-.timeline-page .plain-email {
-  display: inline-block;
-  margin-left: 0.5rem;
-  font-size: 0.85em;
-  color: var(--sub);
+.plain-email {
+  color: var(--muted);
+  font-size: 0.9em;
   user-select: all;
 }
 
-/* Project box at the top of the Projects page */
+/* Type labels, one soft color per type */
 
-.page-projects .card {
-  border: 1px solid var(--ring);
-  border-radius: 0.75rem;
-  padding: 1rem 1.1rem;
-  margin: 0.5rem 0 1.25rem;
-  background: #ffffff;
-}
-
-.page-projects .card h2 {
-  margin: 0 0 0.35rem;
-  font-size: 1.2rem;
-  line-height: 1.3;
-  color: var(--ink);
-}
-
-.page-projects .card p {
-  margin: 0.25rem 0 0;
-  color: var(--sub);
-  line-height: 1.6;
-}
-
-.page-projects .card .links a {
-  margin: 0.5rem 0.5rem 0 0;
-}
-
-.page-projects .timeline {
-  margin-top: 1.5rem;
-}
-
-/* ---------- Teaching page ---------- */
-
-.page-teaching .teaching-intro {
-  margin-bottom: 2rem;
-  font-size: 1.05rem;
-  color: #444444;
-}
-
-.page-teaching .teaching-block {
-  margin-bottom: 2.5rem;
-}
-
-.page-teaching .teaching-block h2 {
-  margin-bottom: 1rem;
-  padding-bottom: 0.3rem;
-  border-bottom: 2px solid #e6e6e6;
-}
-
-.page-teaching .teaching-card {
-  background: #fafafa;
-  border: 1px solid #e8e8e8;
-  border-radius: 14px;
-  padding: 1.2rem 1.4rem;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
-  margin-bottom: 1rem;
-}
-
-.page-teaching .teaching-title {
-  margin: 0 0 0.25rem 0;
-  font-size: 1.15rem;
-}
-
-.page-teaching .teaching-place {
-  margin: 0 0 0.9rem 0;
-  color: #666666;
-  font-size: 0.98rem;
-}
-
-.page-teaching .teaching-card p {
-  margin-top: 0.35rem;
-  margin-bottom: 0.6rem;
-}
-
-.page-teaching .course-list {
-  margin: 0;
-  padding-left: 1.2rem;
-}
-
-.page-teaching .course-list li {
-  margin-bottom: 0.7rem;
-  line-height: 1.7;
-}
-
-.page-teaching .tag {
+.badge {
   display: inline-block;
-  margin: 0.2rem 0.35rem 0.2rem 0;
-  padding: 0.15rem 0.55rem;
-  border-radius: 999px;
-  background: #eef3ff;
-  color: #2f4a8a;
-  font-size: 0.88rem;
+  margin-left: 0.5rem;
+  padding: 0.1rem 0.5rem;
+  border-radius: 4px;
+  background: #eef0f3;
+  color: #3c4043;
+  font-size: 0.72rem;
+  font-weight: 500;
+  line-height: 1.45;
+  letter-spacing: 0.01em;
+  vertical-align: 0.15em;
   white-space: nowrap;
 }
 
-/* ---------- Education page ---------- */
+.badge-journal { background: #e6f0fb; color: #0c447c; }
+.badge-squib { background: #efedfd; color: #3c3489; }
+.badge-proceedings { background: #e1f5ee; color: #085041; }
+.badge-book-chapter { background: #fbeaf0; color: #72243e; }
+.badge-poster { background: #e1f5ee; color: #085041; }
+.badge-invited-talk { background: #efedfd; color: #3c3489; }
+.badge-upcoming { background: #faeeda; color: #633806; }
 
-.page-education .edu {
-  position: relative;
-  margin-top: 0.25rem;
+/* Homepage: selected publications */
+
+.selected-pubs {
+  margin-top: 3.5rem;
 }
 
-.page-education .edu::before {
-  content: "";
-  position: absolute;
-  left: 0.75rem;
-  top: 0.4rem;
-  bottom: 0.4rem;
-  width: 2px;
-  background: #dbe1e8;
+.selected-pubs .list-heading {
+  margin-top: 0;
 }
 
-.page-education .edu-item {
-  position: relative;
-  padding: 0.5rem 0.75rem 0.6rem 2.25rem;
-  margin: 0 0 1.25rem;
-  border-radius: 0.65rem;
+.selected-pubs .entry {
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--line);
 }
 
-.page-education .edu-item:hover {
-  background: rgba(15, 23, 42, 0.04);
+.more-link {
+  margin: 1rem 0 0;
 }
 
-.page-education .dot {
-  position: absolute;
-  left: 0.38rem;
-  top: 1rem;
-  width: 0.8rem;
-  height: 0.8rem;
-  border-radius: 999px;
-  background: var(--accent);
-  box-shadow: 0 0 0 4px #ffffff;
+/* Projects page */
+
+.project-card {
+  margin: 0 0 1.75rem;
+  padding: 1.1rem 1.3rem;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--soft);
 }
 
-.page-education .year-label {
+.project-card h2 {
+  margin: 0 0 0.3rem;
+  font-size: 1.2rem;
+}
+
+.project-description {
   margin: 0;
-  font-size: 0.9rem;
   color: var(--muted);
 }
 
-.page-education .edu-item h3 {
-  margin: 0.1rem 0 0.2rem;
-  font-size: 1.15rem;
+/* Teaching page */
+
+.teaching-intro {
+  margin: 0 0 0.5rem;
+  color: #3c4043;
+  font-size: 1.02rem;
 }
 
-.page-education .meta {
+.teaching-group {
+  padding: 1.1rem 0 0.3rem;
+}
+
+.teaching-group + .teaching-group {
+  border-top: 1px solid var(--line);
+}
+
+.teaching-group-title {
+  margin: 0 0 0.35rem;
+  font-size: 1.05rem;
+  font-weight: 600;
+}
+
+.teaching-place {
+  margin-left: 0.4rem;
+  color: var(--muted);
+  font-weight: 400;
+}
+
+.course-rows {
+  list-style: none;
   margin: 0;
-  color: #3c4043;
-  line-height: 1.6;
+  padding: 0;
+}
+
+.course-row {
+  display: grid;
+  grid-template-columns: 6.5rem minmax(0, 1fr) auto;
+  gap: 1rem;
+  align-items: baseline;
+  padding: 0.5rem 0;
+  border-top: 1px solid #f0f1f3;
+}
+
+.course-row:first-child {
+  border-top: none;
+}
+
+.course-row.no-code .course-name {
+  grid-column: 1 / 3;
+}
+
+.course-code {
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.course-link {
+  margin-left: 0.5rem;
+  font-size: 0.9rem;
+}
+
+.course-terms {
+  color: var(--muted);
+  font-size: 0.92rem;
+  text-align: right;
+  white-space: nowrap;
+}
+
+.course-terms summary {
+  cursor: pointer;
+  list-style: none;
+}
+
+.course-terms summary::-webkit-details-marker {
+  display: none;
+}
+
+.course-terms summary::after {
+  content: " ▾";
+  font-size: 0.8em;
+}
+
+.course-terms details[open] summary::after {
+  content: " ▴";
+}
+
+.term-list {
+  display: block;
+  max-width: 15rem;
+  margin: 0.25rem 0 0 auto;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  white-space: normal;
 }
 
 /* ---------- Phones and small windows ---------- */
+
 
 @media (max-width: 900px) {
   .header-inner {
@@ -881,19 +857,48 @@ table tr:nth-child(2n) td {
     min-height: 420px;
   }
 
-  .timeline-page .toolbar {
+  .toolbar {
     justify-content: stretch;
   }
 
-  .timeline-page .list-filter {
+  .list-filter {
     width: 100%;
   }
 
-  .timeline-page .timeline-item {
-    padding-left: 1.85rem;
+  .year-row,
+  .entry-row {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.4rem;
   }
 
-  .timeline-page .timeline-item h3 {
+  .entry-row .entry-year:empty {
+    display: none;
+  }
+
+  .entry-title {
     font-size: 1rem;
+  }
+
+  .course-row {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.1rem;
+  }
+
+  .course-row.no-code .course-name {
+    grid-column: auto;
+  }
+
+  .course-terms {
+    text-align: left;
+    white-space: normal;
+  }
+
+  .term-list {
+    margin-left: 0;
+  }
+
+  .teaching-place {
+    display: block;
+    margin-left: 0;
   }
 }
