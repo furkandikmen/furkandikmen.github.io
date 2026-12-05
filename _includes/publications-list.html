@@ -10,10 +10,10 @@
   <div class="toolbar">
     <input class="list-filter" type="search" placeholder="Filter by title, author, venue…" aria-label="Filter publications">
   </div>
+  {% include publication-section.html key="review" title="Current work" %}
   {% include publication-section.html key="journal" title="Journal articles" %}
   {% include publication-section.html key="chapter" title="Book chapters" %}
   {% include publication-section.html key="proceedings" title="Conference proceedings" %}
-  {% include publication-section.html key="review" title="Under review" %}
   {% include publication-section.html key="other" title="Other publications" %}
 </div>
 {% include list-filter-script.html %}

@@ -2,9 +2,9 @@
 #
 # HOW TO EDIT
 # Each entry starts with "- year:". To add one, copy an existing entry,
-# paste it at the top, and change the text. Newest first.
+# paste it at the top of its kind, and change the text. Newest first.
 #
-#   year      e.g. 2026, or "Under review"
+#   year      e.g. 2026, or "Under review" (shown first, under "Current work")
 #   title     the title. Write *word* for italics.
 #   type      Journal, Squib, Book chapter or Proceedings.
 #             This decides the section on the page (journal articles, book chapters, proceedings).
@@ -12,12 +12,23 @@
 #   info      authors and venue, in this pattern
 #             Authors. *Venue* volume(issue), pages. Publisher.
 #             Write *text* for italics. "Furkan Dikmen" is made bold automatically.
-#   selected  write "selected: true" to also show the paper on the homepage (choose up to 3)
 #   links     buttons under the entry (label + address). Delete the whole "links:" part for none.
 #             Use the label "DOI" only for https://doi.org/... addresses.
 #
 # Keep the double quotes around the text, and keep the spaces at the start of each line.
 # To list the page by year instead of by type, see "publications_grouping" in _config.yml.
+
+- year: "Under review"
+  title: "Turkish passives have implicit arguments"
+  info: "Furkan Dikmen, Ömer Demirok and Nikos Angelopoulos. Under review in *Language*."
+
+- year: "Under review"
+  title: "Conclusions, requirements, intentions: what’s in a decision?"
+  info: "Furkan Dikmen, Lena Baunaz and Genoveva Puskás. Under review in *Languages*."
+
+- year: "Under review"
+  title: "Truth and realization in attitudes: French fear clauses"
+  info: "Furkan Dikmen and Lena Baunaz. Under review in *Studia Linguistica* (special issue)."
 
 - year: 2026
   title: "What you see is not what you hear"
@@ -31,7 +42,6 @@
   title: "Finding objects of experiences"
   type: "Proceedings"
   info: "Furkan Dikmen. *Proceedings of Sinn und Bedeutung* 30."
-  selected: true
   links:
     - label: "DOI"
       url: "https://doi.org/10.18148/sub/2026.v30.1333"
@@ -72,7 +82,6 @@
   title: "When tense shifts presuppositions: *hani* and monstrous semantics"
   type: "Journal"
   info: "Furkan Dikmen, Elena Guerzoni and Ömer Demirok. *Natural Language Semantics*."
-  selected: true
   links:
     - label: "DOI"
       url: "https://doi.org/10.1007/s11050-023-09215-y"
@@ -113,7 +122,6 @@
   title: "How can a language have double passives but lack antipassives?"
   type: "Journal"
   info: "Furkan Dikmen, Ömer Demirok and Balkız Öztürk. *Glossa: a journal of general linguistics* 7(1)."
-  selected: true
   links:
     - label: "Paper"
       url: "https://www.glossa-journal.org/article/id/6553/"
@@ -143,15 +151,3 @@
       url: "https://furkandikmen.com/assets/publications/Associative_plurality_in_Turkish.pdf"
     - label: "Series"
       url: "http://mitwpl.mit.edu/catalog/mwpl93/"
-
-- year: "Under review"
-  title: "Turkish passives have implicit arguments"
-  info: "Furkan Dikmen, Ömer Demirok and Nikos Angelopoulos. Under review in *Language*."
-
-- year: "Under review"
-  title: "Conclusions, requirements, intentions: what’s in a decision?"
-  info: "Furkan Dikmen, Lena Baunaz and Genoveva Puskás. Under review in *Languages*."
-
-- year: "Under review"
-  title: "Truth and realization in attitudes: French fear clauses"
-  info: "Furkan Dikmen and Lena Baunaz. Under review in *Studia Linguistica* (special issue)."
