@@ -4,25 +4,11 @@ title: CV
 permalink: /cv/
 ---
 
-<!-- Font Awesome linki, _includes/head.html içine eklersen kalıcı olur -->
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<div class="cv-actions">
+  <a class="button primary" href="{{ '/assets/CV-dikmen.pdf' | relative_url }}" target="_blank" rel="noopener">Open the CV in a new tab</a>
+  <a class="button" href="{{ '/assets/CV-dikmen.pdf' | relative_url }}" download>Download PDF</a>
+</div>
 
-<style>
-.cv-icon {
-  font-size: 60px;
-  color: #2c3e50;
-  transition: all 0.3s ease;
-}
-.cv-icon:hover {
-  color: #e74c3c;
-  transform: scale(1.2);
-  text-shadow: 2px 2px 8px rgba(0,0,0,0.3);
-}
-</style>
-
-<a href="https://furkandikmen.com/assets/CV-dikmen.pdf" target="_blank" rel="noopener">
-  <i class="fa-solid fa-file-pdf cv-icon"></i>
-</a>
-
-
-
+<object class="cv-embed" data="{{ '/assets/CV-dikmen.pdf' | relative_url }}#navpanes=0&view=FitH" type="application/pdf" aria-label="CV of Furkan Dikmen">
+  <p>Your browser cannot show the CV on this page. <a href="{{ '/assets/CV-dikmen.pdf' | relative_url }}">Open the PDF instead</a>.</p>
+</object>

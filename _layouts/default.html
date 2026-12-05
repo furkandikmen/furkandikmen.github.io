@@ -1,58 +1,89 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
   <head>
     <title>{% if page.title %}{{ page.title }} – {% endif %}{{ site.name }} – {{ site.description }}</title>
     {% seo title=false %}
     {% include meta.html %}
+    <script>document.documentElement.className += ' js';</script>
 
     <link rel="stylesheet" type="text/css" href="{{ site.baseurl }}/assets/style.css" />
     <link rel="alternate" type="application/rss+xml" title="{{ site.name }} - {{ site.description }}" href="{{ site.baseurl }}/feed.xml" />
-    <link rel="canonical" href="{{ site.url }}{{ page.url }}" />
 
-    <meta name="theme-color" content="#000000">
+    <meta name="theme-color" content="#ffffff">
     <link rel="icon" type="image/png" sizes="32x32" href="{{ site.baseurl }}/images/favicon-32x32.png">
     {% include analytics_head.html %}
   </head>
 
   <body>
-    <div id="bar"></div>
-    <div class="wrapper-container">
-      <div class="wrapper-masthead">
-        <div class="container">
-          <header class="masthead clearfix">
-            <a href="{{ site.baseurl }}/" class="site-avatar"><img src="{{ site.baseurl }}{{ site.avatar }}" alt="{{ site.title }}" /></a>
+    <a class="skip-link" href="#main">Skip to main content</a>
 
-            <div class="site-info">
-              <h1 class="site-name"><a href="{{ site.baseurl }}/">{{ site.name }}</a></h1>
-              <p class="site-description">{{ site.description }}</p> 
-            </div>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="site-title" href="{{ site.baseurl }}/">{{ site.name }}</a>
 
-            <nav>
-              <a href="{{ site.baseurl }}/">About</a>
-              <a href="{{ site.baseurl }}/publications">Publications</a>
-              <a href="{{ site.baseurl }}/presentations">Presentations</a>
-              <a href="{{ site.baseurl }}/teaching">Teaching</a>
-              <a href="{{ site.baseurl }}/cv">CV</a>
-              <a href="{{ site.baseurl }}/projects">Projects</a>
-            </nav>
-          </header>
-        </div>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+          <span class="menu-icon" aria-hidden="true"></span>
+          Menu
+        </button>
+
+        <nav id="site-nav" class="site-nav" aria-label="Main menu">
+          {% for item in site.navigation %}
+          <a href="{{ item.url | relative_url }}"{% if page.url == item.url %} class="active" aria-current="page"{% endif %}>{{ item.title }}</a>
+          {% endfor %}
+        </nav>
       </div>
+    </header>
 
-      <div class="wrapper-main">
-        <div id="main" role="main" class="container">
-          {{ content }}
-        </div>
+    {% if page.url == "/" %}
+    <section class="banner banner-home{% if site.banner_image %} has-image{% endif %}"{% if site.banner_image %} style="background-image: url('{{ site.banner_image | relative_url }}');"{% endif %}>
+      <div class="banner-inner">
+        <h1 class="banner-name">{{ site.banner_name }}</h1>
+        <p class="banner-degree">{{ site.banner_degree }}</p>
+        <p class="banner-affiliation">{{ site.banner_affiliation }}</p>
       </div>
+    </section>
+    {% elsif page.layout == "page" %}
+    <section class="banner banner-page{% if site.banner_image %} has-image{% endif %}"{% if site.banner_image %} style="background-image: url('{{ site.banner_image | relative_url }}');"{% endif %}>
+      <div class="banner-inner">
+        <h1 class="banner-title">{{ page.title }}</h1>
+      </div>
+    </section>
+    {% endif %}
 
-      <div class="wrapper-footer">
-        <div class="container">
-          <footer class="footer">
-            {% include svg-icons.html %}
-          </footer>
-        </div>
+    <main id="main" class="site-main" role="main">
+      <div class="container">
+        {{ content }}
       </div>
-    </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p class="footer-label">Contact me here</p>
+        <p class="footer-email"><a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a></p>
+
+        {% if site.profiles %}
+        <ul class="footer-profiles">
+          {% for profile in site.profiles %}
+          <li><a href="{{ profile.url }}" target="_blank" rel="noopener noreferrer">{{ profile.title }}</a></li>
+          {% endfor %}
+        </ul>
+        {% endif %}
+
+        <p class="footer-copy">© {{ site.time | date: "%Y" }} {{ site.author }}</p>
+      </div>
+    </footer>
+
+    <script>
+      (function () {
+        var button = document.querySelector('.menu-toggle');
+        var nav = document.getElementById('site-nav');
+        if (!button || !nav) return;
+        button.addEventListener('click', function () {
+          var open = nav.classList.toggle('open');
+          button.setAttribute('aria-expanded', open ? 'true' : 'false');
+        });
+      })();
+    </script>
 
     {% include analytics.html %}
   </body>

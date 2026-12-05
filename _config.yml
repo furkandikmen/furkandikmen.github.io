@@ -18,7 +18,48 @@ avatar: /images/PROFILEE.jpg
 # Flags below are optional
 #
 
-# Includes an icon in the footer for each username you enter
+# Banner text (shown on the homepage banner, like the Google Sites version)
+banner_name: Furkan Dikmen
+banner_degree: Dr. in Language Sciences - Linguistics
+banner_affiliation: Université Côte d'Azur, CNRS
+
+# Optional banner picture. Leave empty for a plain color banner.
+# To use a picture, put it in the images folder and write its path, e.g. /images/banner.jpg
+banner_image:
+
+# Menu at the top of every page (order = order in the menu)
+navigation:
+  - title: About
+    url: /
+  - title: Education
+    url: /education/
+  - title: Publications
+    url: /publications/
+  - title: Presentations
+    url: /presentations/
+  - title: Teaching
+    url: /teaching/
+  - title: CV
+    url: /cv/
+  - title: Projects
+    url: /projects/
+
+# Contact details shown at the bottom of every page
+contact_email: furkan.dikmen@etu.univ-cotedazur.fr
+
+# Profile links shown at the bottom of every page.
+# Add or remove lines as you like (title + full address).
+profiles:
+  - title: ResearchGate
+    url: https://www.researchgate.net/profile/Furkan-Dikmen
+  # - title: Google Scholar
+  #   url: https://scholar.google.com/citations?user=YOUR_ID
+  # - title: ORCID
+  #   url: https://orcid.org/YOUR_ORCID
+  # - title: PhilPeople
+  #   url: https://philpeople.org/profiles/YOUR_NAME
+
+# Older footer settings from the previous theme (kept, no longer used by the layout)
 footer-links:
   dribbble:
   email: furkan.dikmen@etu.univ-cotedazur.fr
@@ -53,8 +94,8 @@ footer-email-plain: "furkan.dikmen@etu.univ-cotedazur.fr"
 
 # Your website URL (e.g. http://amitmerchant1990.github.io or http://www.amitmerchant.com)
 # Used for Sitemap.xml and your RSS feed
-url: http://www.furkandikmen.com
-enforce_ssl: https://www.furkandikmen.com
+url: https://furkandikmen.com
+enforce_ssl: https://furkandikmen.com
 
 # If you're hosting your site at a Project repository on GitHub pages
 # (http://yourusername.github.io/repository-name)
