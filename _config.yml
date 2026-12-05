@@ -24,6 +24,10 @@ avatar: /images/PROFILEE.jpg
 banner_color: "#005f9e"
 banner_color_2: "#1b8fd0"
 
+# Gentle motion: moving waves and shifting color in the banner, and entries fading in.
+# Write "motion: false" to turn all of it off.
+motion: true
+
 # Text in the banner on the homepage (your photo is "avatar" above)
 banner_name: Furkan Dikmen
 banner_degree: Dr. in Language Sciences - Linguistics

@@ -330,6 +330,113 @@ table td {
   letter-spacing: -0.01em;
 }
 
+/* ---------- Motion (turn off with "motion: false" in _config.yml) ---------- */
+
+.motion .banner {
+  background: linear-gradient(120deg, var(--banner), var(--banner-to), var(--banner));
+  background-size: 220% 220%;
+  animation: tide 18s ease-in-out infinite alternate;
+}
+
+@keyframes tide {
+  from { background-position: 0% 50%; }
+  to { background-position: 100% 50%; }
+}
+
+.motion .banner-inner > * {
+  animation: rise 1s ease-out both;
+}
+
+.motion .banner-inner > :nth-child(2) {
+  animation-delay: 0.15s;
+}
+
+.motion .banner-inner > :nth-child(3) {
+  animation-delay: 0.3s;
+}
+
+@keyframes rise {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: none; }
+}
+
+.motion .banner-home {
+  padding-bottom: 104px;
+}
+
+.motion .banner-page {
+  padding-bottom: 70px;
+}
+
+.banner-waves {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  height: 52px;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.banner-page .banner-waves {
+  height: 34px;
+}
+
+.banner-waves .wave {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 200%;
+  height: 100%;
+}
+
+.banner-waves svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.wave-back {
+  opacity: 0.3;
+  animation: drift 30s linear infinite reverse;
+}
+
+.wave-front {
+  color: var(--page);
+  animation: drift 20s linear infinite;
+}
+
+@keyframes drift {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+.js .reveal {
+  opacity: 0;
+  transform: translateY(14px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.js .reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .motion .banner,
+  .motion .banner-inner > *,
+  .wave-back,
+  .wave-front {
+    animation: none;
+  }
+
+  .js .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+
 /* ---------- Main content ---------- */
 
 .site-main {
@@ -881,6 +988,22 @@ table td {
 
   .banner-page {
     padding: 32px 0 28px;
+  }
+
+  .motion .banner-home {
+    padding-bottom: 76px;
+  }
+
+  .motion .banner-page {
+    padding-bottom: 50px;
+  }
+
+  .banner-waves {
+    height: 36px;
+  }
+
+  .banner-page .banner-waves {
+    height: 26px;
   }
 
   .banner-name {

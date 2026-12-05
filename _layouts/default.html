@@ -15,7 +15,7 @@
     {% include analytics_head.html %}
   </head>
 
-  <body>
+  <body{% if site.motion != false %} class="motion"{% endif %}>
     <a class="skip-link" href="#main">Skip to main content</a>
 
     <header class="site-header">
@@ -42,12 +42,14 @@
         <p class="banner-degree">{{ site.banner_degree }}</p>
         <p class="banner-affiliation">{{ site.banner_affiliation }}</p>
       </div>
+      {% if site.motion != false %}{% include banner-waves.html %}{% endif %}
     </section>
     {% elsif page.layout == "page" %}
     <section class="banner banner-page">
       <div class="banner-inner">
         <h1 class="banner-title">{{ page.title }}</h1>
       </div>
+      {% if site.motion != false %}{% include banner-waves.html %}{% endif %}
     </section>
     {% endif %}
 
@@ -85,6 +87,28 @@
         });
       })();
     </script>
+
+    {% if site.motion != false %}
+    <script>
+      (function () {
+        if (!('IntersectionObserver' in window)) return;
+        if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+        var items = document.querySelectorAll('.home-intro, .project-card, .list-heading, .entry-row, .year-row, .teaching-group');
+        var observer = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { rootMargin: '0px 0px -6% 0px', threshold: 0.05 });
+        items.forEach(function (item) {
+          item.classList.add('reveal');
+          observer.observe(item);
+        });
+      })();
+    </script>
+    {% endif %}
 
     {% include analytics.html %}
   </body>
