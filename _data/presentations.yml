@@ -16,6 +16,7 @@
 #   links  links under the entry (label + address). Delete the whole "links:" part for none.
 #          PDF, Handout, Abstract, Slides and Poster get a document icon, other labels an arrow.
 #
+# These presentations also go into the PDF CV (see cv.yml).
 # Keep the double quotes around the text, and keep the spaces at the start of each line.
 
 - year: 2026

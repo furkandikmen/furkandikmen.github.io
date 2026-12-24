@@ -16,6 +16,7 @@
 #             Use the label "DOI" only for https://doi.org/... addresses.
 #             PDF and Preprint get a document icon, other labels an arrow.
 #
+# These publications also go into the PDF CV (see cv.yml).
 # Keep the double quotes around the text, and keep the spaces at the start of each line.
 # To list the page by year instead of by type, see "publications_grouping" in _config.yml.
 

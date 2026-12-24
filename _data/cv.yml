@@ -1,0 +1,118 @@
+# CV (the PDF on the CV page, /assets/CV-dikmen.pdf)
+#
+# HOW IT WORKS
+# GitHub makes the PDF again after every change to the site, so there is nothing to upload.
+# The new PDF is online a few minutes after the change.
+# Education, Publications, Presentations and Teaching are filled in from the website lists
+# (education.yml, publications.yml, presentations.yml, teaching.yml).
+# So a new paper or talk is added once, in its website list, and appears in both places.
+# This file holds what appears only in the CV, and the order of the sections.
+#
+# HOW TO EDIT
+# The sections are listed top to bottom. Each one starts with "- heading:".
+# Move a whole block to move a section. Delete a block to leave the section out.
+#
+#   heading    the section title in the PDF
+#   from       fills the section from a website list
+#              (education.yml, publications.yml, presentations.yml or teaching.yml)
+#   text       for a section that is one paragraph
+#   entries    for a section that is a list. Each entry can have
+#                when      shown on the left in grey
+#                title     shown in bold
+#                text      a normal line
+#                details   a smaller line
+#                url       makes the title a link
+#              A line "- subheading:" starts a small heading inside the list
+#              (see Professional service).
+#   extra      (Publications and Presentations only) entries that appear only in the CV.
+#              Write them exactly like the entries of the website list.
+#              They come before the website entries of the same kind.
+#
+# Write *text* for italics. "Furkan Dikmen" is made bold automatically.
+# Keep the double quotes around the text, and keep the spaces at the start of each line.
+
+name: "Furkan Dikmen"
+email: "fdikmen13@ku.edu.tr"
+website: "furkandikmen.com"
+
+sections:
+
+  - heading: "Research interests"
+    text: "semantics, pragmatics, (object-based) truthmaker semantics, clausal embedding, discourse markers, morphosyntax and interpretation in relation to Nanosyntax and Distributed Morphology, plurals, issues in argument and event structure particularly passivization, natural language ontology"
+
+  - heading: "Academic positions"
+    entries:
+      - when: "Feb 2024–Jan 2027"
+        title: "Doctoral Researcher"
+        text: "*Centre national de la recherche scientifique (CNRS)*, Nice, France"
+        details: "ANR-DFG funded project: *IMMAGES - Hosting a clause IMplications for the MAtrix and its GuestS* (ANR-22-FRAL-0005)"
+      - when: "2019–2024"
+        title: "Research Assistant"
+        text: "*Boğaziçi University, Department of Linguistics*, Istanbul, Türkiye"
+
+  - heading: "Education"
+    from: "education.yml"
+
+  - heading: "Publications"
+    from: "publications.yml"
+    extra:
+      - year: "Under contract"
+        type: "Book"
+        title: "The ontology of situations and truthmakers"
+        info: "Furkan Dikmen and Friederike Moltmann. *Cambridge Elements in the Philosophy of Language*, Cambridge University Press. Under contract."
+
+  - heading: "Presentations"
+    from: "presentations.yml"
+
+  - heading: "Teaching"
+    from: "teaching.yml"
+
+  - heading: "Scholarships & awards"
+    entries:
+      - when: "2017–2020"
+        title: "TÜBİTAK (The Scientific and Technological Research Council of Türkiye)"
+        details: "General Scholarship for MA students"
+      - when: "2017"
+        title: "Top Ranking Student Award"
+        details: "Koç University"
+
+  - heading: "Professional service"
+    entries:
+      - subheading: "Journal reviewing"
+      - when: "2026"
+        text: "*Morphology*"
+      - when: "2026"
+        text: "*Natural Language and Linguistic Theory (NLLT)*"
+      - when: "2026"
+        text: "*Dil Dergisi*"
+      - when: "2025"
+        text: "*Glossa: a journal of general linguistics*"
+      - when: "2024"
+        text: "*Isogloss*"
+      - when: "2023"
+        text: "*Dilbilim Araştırmaları Dergisi (Journal of Linguistics Research)*"
+      - subheading: "Conference reviewing"
+      - when: "2026"
+        text: "Semantics and Philosophy in Europe"
+      - when: "2025"
+        text: "DM meets Nano workshop"
+      - when: "2025"
+        text: "Student Conference on Linguistics (SCOL25)"
+      - when: "2024"
+        text: "Student Conference on Linguistics (SCOL24)"
+      - when: "2023"
+        text: "Student Conference on Linguistics (SCOL23)"
+      - when: "2022"
+        text: "Theoretical Linguistics and Languages of the Caucasus (TLLC)"
+      - when: "2019"
+        text: "Student Conference on Theoretical and Experimental Linguistics (BUSCTEL)"
+
+  - heading: "Languages & skills"
+    entries:
+      - when: "Languages"
+        text: "Turkish (Native); English (Fluent); Italian (Intermediate); French (Beginner)."
+      - when: "Technical"
+        text: "LaTeX; Praat."
+
+  - heading: "Certifications"
+    text: "Certificates of teaching Turkish as a foreign language and of pedagogical formation"

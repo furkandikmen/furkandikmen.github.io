@@ -17,6 +17,7 @@
 #            - label: "Syllabus"
 #              url: "/assets/syllabus/your-file.pdf"
 #
+# These courses also go into the PDF CV (see cv.yml).
 # Keep the double quotes around the text, and keep the spaces at the start of each line.
 
 intro: "I am teaching COGS500.01 at Boğaziçi University in Fall 2026. I have previously taught courses in linguistics and Turkish language instruction at Boğaziçi University and served as a lecturer at the Morphopalooza Summer School at Masaryk University in 2026."
