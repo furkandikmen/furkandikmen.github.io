@@ -36,8 +36,8 @@
   type: "Squib"
   info: "Furkan Dikmen and Lena Baunaz. *Glossa: a journal of general linguistics*."
   links:
-    - label: "Preprint"
-      url: "https://furkandikmen.com/assets/publications/main text.pdf"
+    - label: "DOI"
+      url: "https://doi.org/10.16995/glossa.30119"
 
 - year: 2026
   title: "Finding objects of experiences"
