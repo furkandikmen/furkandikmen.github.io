@@ -93,6 +93,8 @@ sections:
         text: "*Dilbilim Araştırmaları Dergisi (Journal of Linguistics Research)*"
       - subheading: "Conference reviewing"
       - when: "2026"
+        text: "The 63rd Annual Meeting of the Chicago Linguistic Society"
+      - when: "2026"
         text: "Closing Conference of the IMMAGES Project (ANR-DFG)"
       - when: "2026"
         text: "Semantics and Philosophy in Europe"
