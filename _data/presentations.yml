@@ -79,6 +79,14 @@
       url: "https://furkandikmen.com/assets/presentations/GoingRomance%20(6).pdf"
 
 - year: 2025
+  title: "Seemings, their content and *as if* clauses"
+  type: "Talk"
+  info: "Furkan Dikmen. IMMAGES workshop, Université de Tours, Tours, France."
+  links:
+    - label: "Handout"
+      url: "https://furkandikmen.com/assets/presentations/tours_workshop%20(13).pdf"
+
+- year: 2025
   title: "Finding objects of experiences"
   type: "Poster"
   info: "Furkan Dikmen. Sinn und Bedeutung 30 (SuB30), Frankfurt, Germany."
@@ -93,6 +101,22 @@
   links:
     - label: "Event page"
       url: "https://www.universiteitleiden.nl/en/events/2025/02/vowel-harmony"
+
+- year: 2024
+  title: "Marking belief shifts"
+  type: "Talk"
+  info: "Furkan Dikmen. IMMAGES seminar, online."
+  links:
+    - label: "Handout"
+      url: "https://furkandikmen.com/assets/presentations/immages_presentation_dec_18%20(2).pdf"
+
+- year: 2024
+  title: "*Find* verbs and discretionary predicates"
+  type: "Talk"
+  info: "Furkan Dikmen. IMMAGES workshop, Tübingen, Germany."
+  links:
+    - label: "Handout"
+      url: "https://furkandikmen.com/assets/presentations/find_predicates(1).pdf"
 
 - year: 2024
   title: "A novel account of Turkish singular and plural marking"
