@@ -43,7 +43,7 @@ sections:
   - heading: "Academic positions"
     entries:
       - when: "Feb 2024–Jan 2027"
-        title: "Doctoral Researcher"
+        title: "Researcher"
         text: "*Centre national de la recherche scientifique (CNRS)*, Nice, France"
         details: "ANR-DFG funded project: *IMMAGES - Hosting a clause IMplications for the MAtrix and its GuestS* (ANR-22-FRAL-0005)"
       - when: "Fall 2026"
